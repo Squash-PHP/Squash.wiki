@@ -14,7 +14,7 @@ Returns the sorted array.
 
 ```php
 $unsortedArray = [64, 34, 25, 12, 22, 11, 90];
-$sortedArray = $squash->sort->bubble($unsortedArray);
+$sortedArray = $Squash->sort->bubble($unsortedArray);
 print_r($sortedArray); // Outputs: [11, 12, 22, 25, 34, 64, 90]
 ```
 
